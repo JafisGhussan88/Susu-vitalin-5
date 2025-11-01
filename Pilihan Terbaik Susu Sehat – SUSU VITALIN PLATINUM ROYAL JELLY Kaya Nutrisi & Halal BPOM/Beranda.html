@@ -1,0 +1,1066 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>VITALIN Platinum - Susu Kambing Bubuk dengan Royal Jelly</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        /* Variabel Warna dan Font */
+        :root {
+            --gold: #D4AF37;
+            --gold-light: #F4E4A6;
+            --gold-dark: #B8860B;
+            --dark: #333333;
+            --light: #f9f9f9;
+            --gray: #777777;
+            --transition: all 0.3s ease;
+        }
+
+        /* Reset dan Base Styles */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            color: var(--dark);
+            background-color: var(--light);
+            overflow-x: hidden;
+        }
+
+        h1, h2, h3, h4 {
+            font-weight: 600;
+            line-height: 1.3;
+            margin-bottom: 1rem;
+        }
+
+        p {
+            margin-bottom: 1rem;
+        }
+
+        a {
+            text-decoration: none;
+            color: inherit;
+        }
+
+        ul {
+            list-style: none;
+        }
+
+        .container {
+            width: 90%;
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 15px;
+        }
+
+        .section {
+            padding: 80px 0;
+        }
+
+        .section-title {
+            text-align: center;
+            margin-bottom: 50px;
+            position: relative;
+        }
+
+        .section-title::after {
+            content: '';
+            position: absolute;
+            bottom: -15px;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 80px;
+            height: 3px;
+            background-color: var(--gold);
+        }
+
+        .btn {
+            display: inline-block;
+            padding: 12px 30px;
+            background-color: var(--gold);
+            color: white;
+            border: none;
+            border-radius: 30px;
+            font-weight: 600;
+            cursor: pointer;
+            transition: var(--transition);
+            text-align: center;
+        }
+
+        .btn:hover {
+            background-color: var(--gold-dark);
+            transform: translateY(-3px);
+            box-shadow: 0 10px 20px rgba(0, 0, 0, 0.1);
+        }
+
+        /* Header Styles */
+        header {
+            background-color: white;
+            box-shadow: 0 2px 15px rgba(0, 0, 0, 0.1);
+            position: fixed;
+            width: 100%;
+            top: 0;
+            z-index: 1000;
+            transition: var(--transition);
+        }
+
+        .header-container {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 15px 0;
+        }
+
+        .logo {
+            font-size: 1.8rem;
+            font-weight: 700;
+            color: var(--gold);
+            display: flex;
+            align-items: center;
+        }
+
+        .logo span {
+            color: var(--dark);
+        }
+
+        .nav-menu {
+            display: flex;
+        }
+
+        .nav-menu li {
+            margin-left: 30px;
+        }
+
+        .nav-menu a {
+            font-weight: 500;
+            transition: var(--transition);
+            position: relative;
+        }
+
+        .nav-menu a:hover {
+            color: var(--gold);
+        }
+
+        .nav-menu a::after {
+            content: '';
+            position: absolute;
+            bottom: -5px;
+            left: 0;
+            width: 0;
+            height: 2px;
+            background-color: var(--gold);
+            transition: var(--transition);
+        }
+
+        .nav-menu a:hover::after {
+            width: 100%;
+        }
+
+        .mobile-toggle {
+            display: none;
+            font-size: 1.5rem;
+            cursor: pointer;
+        }
+
+        /* Hero Section */
+        .hero {
+            background: linear-gradient(rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0.7)), url('https://images.unsplash.com/photo-1550583724-b2692b85b150?ixlib=rb-1.2.1&auto=format&fit=crop&w=1350&q=80');
+            background-size: cover;
+            background-position: center;
+            height: 100vh;
+            display: flex;
+            align-items: center;
+            color: white;
+            text-align: center;
+        }
+
+        .hero-content {
+            max-width: 800px;
+            margin: 0 auto;
+            animation: fadeInUp 1s ease;
+        }
+
+        .hero h1 {
+            font-size: 3rem;
+            margin-bottom: 20px;
+            text-shadow: 2px 2px 5px rgba(0, 0, 0, 0.5);
+        }
+
+        .hero p {
+            font-size: 1.2rem;
+            margin-bottom: 30px;
+        }
+
+        .hero .btn {
+            font-size: 1.1rem;
+            padding: 15px 40px;
+        }
+
+        /* Masalah Section */
+        .masalah {
+            background-color: white;
+        }
+
+        .masalah-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+        }
+
+        .masalah-item {
+            background-color: #f9f9f9;
+            border-radius: 10px;
+            padding: 25px;
+            text-align: center;
+            transition: var(--transition);
+            border: 1px solid #eee;
+        }
+
+        .masalah-item:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 15px 30px rgba(0, 0, 0, 0.1);
+            border-color: var(--gold-light);
+        }
+
+        .masalah-icon {
+            font-size: 2.5rem;
+            color: var(--gold);
+            margin-bottom: 15px;
+        }
+
+        /* About Section */
+        .about {
+            background-color: #f5f5f5;
+        }
+
+        .about-content {
+            display: flex;
+            align-items: center;
+            gap: 50px;
+        }
+
+        .about-text {
+            flex: 1;
+        }
+
+        .about-image {
+            flex: 1;
+            border-radius: 10px;
+            overflow: hidden;
+            box-shadow: 0 15px 30px rgba(0, 0, 0, 0.1);
+            transition: var(--transition);
+        }
+
+        .about-image:hover {
+            transform: translateY(-10px);
+        }
+
+        .about-image img {
+            width: 100%;
+            height: auto;
+            display: block;
+            transition: var(--transition);
+        }
+
+        .about-image:hover img {
+            transform: scale(1.05);
+        }
+
+        /* Features Section */
+        .features {
+            background-color: white;
+        }
+
+        .features-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+        }
+
+        .feature-card {
+            background-color: white;
+            border-radius: 10px;
+            padding: 30px;
+            text-align: center;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+            transition: var(--transition);
+            border: 1px solid #f0f0f0;
+        }
+
+        .feature-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 15px 30px rgba(0, 0, 0, 0.1);
+            border-color: var(--gold-light);
+        }
+
+        .feature-icon {
+            font-size: 2.5rem;
+            color: var(--gold);
+            margin-bottom: 20px;
+        }
+
+        /* Gallery Section */
+        .gallery {
+            background-color: #f5f5f5;
+        }
+
+        .gallery-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+            gap: 20px;
+        }
+
+        .gallery-item {
+            border-radius: 10px;
+            overflow: hidden;
+            position: relative;
+            height: 250px;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+            transition: var(--transition);
+        }
+
+        .gallery-item:hover {
+            transform: scale(1.05);
+        }
+
+        .gallery-item img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: var(--transition);
+        }
+
+        .gallery-item:hover img {
+            transform: scale(1.1);
+        }
+
+        /* Benefits Section */
+        .benefits {
+            background-color: white;
+        }
+
+        .benefits-content {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 30px;
+        }
+
+        .benefit-list {
+            flex: 1;
+            min-width: 300px;
+        }
+
+        .benefit-item {
+            background-color: white;
+            border-radius: 10px;
+            padding: 20px;
+            margin-bottom: 15px;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+            transition: var(--transition);
+            display: flex;
+            align-items: center;
+            border: 1px solid #f0f0f0;
+        }
+
+        .benefit-item:hover {
+            transform: translateX(10px);
+            border-color: var(--gold-light);
+        }
+
+        .benefit-icon {
+            color: var(--gold);
+            margin-right: 15px;
+            font-size: 1.5rem;
+        }
+
+        /* Pricing Section */
+        .pricing {
+            background-color: #f5f5f5;
+        }
+
+        .pricing-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+        }
+
+        .pricing-card {
+            background-color: white;
+            border-radius: 10px;
+            padding: 30px;
+            text-align: center;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+            transition: var(--transition);
+            position: relative;
+            border: 1px solid #f0f0f0;
+        }
+
+        .pricing-card.popular {
+            border: 2px solid var(--gold);
+            transform: scale(1.05);
+        }
+
+        .pricing-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 15px 30px rgba(0, 0, 0, 0.1);
+        }
+
+        .pricing-card.popular:hover {
+            transform: scale(1.05) translateY(-10px);
+        }
+
+        .pricing-badge {
+            position: absolute;
+            top: -10px;
+            right: 20px;
+            background-color: var(--gold);
+            color: white;
+            padding: 5px 15px;
+            border-radius: 20px;
+            font-size: 0.8rem;
+            font-weight: 600;
+        }
+
+        .price {
+            font-size: 2.5rem;
+            font-weight: 700;
+            color: var(--gold);
+            margin: 20px 0;
+        }
+
+        .price span {
+            font-size: 1rem;
+            color: var(--gray);
+        }
+
+        /* Product Info Section */
+        .product-info {
+            background-color: white;
+        }
+
+        .info-cards {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+        }
+
+        .info-card {
+            background-color: #f9f9f9;
+            border-radius: 10px;
+            padding: 25px;
+            text-align: center;
+            transition: var(--transition);
+        }
+
+        .info-card:hover {
+            background-color: var(--gold-light);
+            transform: translateY(-5px);
+        }
+
+        .info-card h3 {
+            color: var(--gold);
+            margin-bottom: 15px;
+        }
+
+        /* Guarantee Section */
+        .guarantee {
+            background-color: #f5f5f5;
+            text-align: center;
+        }
+
+        .guarantee-content {
+            max-width: 800px;
+            margin: 0 auto;
+        }
+
+        .guarantee-icon {
+            font-size: 4rem;
+            color: var(--gold);
+            margin-bottom: 20px;
+        }
+
+        /* Contact Section */
+        .contact {
+            background: linear-gradient(rgba(0, 0, 0, 0.8), rgba(0, 0, 0, 0.8)), url('https://images.unsplash.com/photo-1579546929662-711aa81148cf?ixlib=rb-1.2.1&auto=format&fit=crop&w=1350&q=80');
+            background-size: cover;
+            background-position: center;
+            color: white;
+            text-align: center;
+        }
+
+        .contact .section-title::after {
+            background-color: white;
+        }
+
+        .contact-info {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 30px;
+            margin-top: 40px;
+        }
+
+        .contact-item {
+            background-color: rgba(255, 255, 255, 0.1);
+            padding: 20px;
+            border-radius: 10px;
+            transition: var(--transition);
+        }
+
+        .contact-item:hover {
+            background-color: rgba(255, 255, 255, 0.2);
+            transform: translateY(-5px);
+        }
+
+        /* Footer */
+        footer {
+            background-color: var(--dark);
+            color: white;
+            padding: 50px 0 20px;
+        }
+
+        .footer-content {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-between;
+            gap: 40px;
+            margin-bottom: 40px;
+        }
+
+        .footer-column {
+            flex: 1;
+            min-width: 200px;
+        }
+
+        .footer-column h3 {
+            color: var(--gold);
+            margin-bottom: 20px;
+            position: relative;
+            padding-bottom: 10px;
+        }
+
+        .footer-column h3::after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            width: 40px;
+            height: 2px;
+            background-color: var(--gold);
+        }
+
+        .footer-links li {
+            margin-bottom: 10px;
+        }
+
+        .footer-links a {
+            transition: var(--transition);
+        }
+
+        .footer-links a:hover {
+            color: var(--gold);
+            padding-left: 5px;
+        }
+
+        .copyright {
+            text-align: center;
+            padding-top: 20px;
+            border-top: 1px solid rgba(255, 255, 255, 0.1);
+        }
+
+        /* Animations */
+        @keyframes fadeInUp {
+            from {
+                opacity: 0;
+                transform: translateY(30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        /* Responsive Styles */
+        @media (max-width: 992px) {
+            .about-content {
+                flex-direction: column;
+            }
+            
+            .hero h1 {
+                font-size: 2.5rem;
+            }
+            
+            .pricing-card.popular {
+                transform: scale(1);
+            }
+            
+            .pricing-card.popular:hover {
+                transform: translateY(-10px);
+            }
+        }
+
+        @media (max-width: 768px) {
+            .nav-menu {
+                position: fixed;
+                top: 70px;
+                right: -100%;
+                background-color: white;
+                width: 80%;
+                height: calc(100vh - 70px);
+                flex-direction: column;
+                align-items: center;
+                padding-top: 50px;
+                transition: var(--transition);
+                box-shadow: -5px 0 15px rgba(0, 0, 0, 0.1);
+            }
+
+            .nav-menu.active {
+                right: 0;
+            }
+
+            .nav-menu li {
+                margin: 15px 0;
+            }
+
+            .mobile-toggle {
+                display: block;
+            }
+
+            .hero h1 {
+                font-size: 2rem;
+            }
+
+            .section {
+                padding: 60px 0;
+            }
+        }
+
+        @media (max-width: 576px) {
+            .hero h1 {
+                font-size: 1.8rem;
+            }
+            
+            .hero p {
+                font-size: 1rem;
+            }
+            
+            .section-title {
+                font-size: 1.8rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <div class="container header-container">
+            <a href="#" class="logo">VITALIN<span>Platinum</span></a>
+            <div class="mobile-toggle">☰</div>
+            <ul class="nav-menu">
+                <li><a href="#home">Beranda</a></li>
+                <li><a href="#masalah">Masalah</a></li>
+                <li><a href="#about">Tentang</a></li>
+                <li><a href="#features">Keunggulan</a></li>
+                <li><a href="#gallery">Galeri</a></li>
+                <li><a href="#benefits">Manfaat</a></li>
+                <li><a href="#pricing">Harga</a></li>
+                <li><a href="#contact">Pesan</a></li>
+            </ul>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="container">
+            <div class="hero-content">
+                <h1>SUSU KAMBING BUBUK VITALIN PLATINUM ROYAL JELLY</h1>
+                <p>Sehat, Bergizi, dan Halal - Solusi tepat untuk menjaga daya tahan tubuh, memperkuat tulang, dan menambah vitalitas secara alami</p>
+                <a href="#contact" class="btn">Pesan Sekarang</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Masalah Section -->
+    <section class="section masalah" id="masalah">
+        <div class="container">
+            <h2 class="section-title">Apakah Anda Mengalami Masalah Ini?</h2>
+            <div class="masalah-grid">
+                <div class="masalah-item">
+                    <div class="masalah-icon">🦴</div>
+                    <h3>Rematik & Nyeri Sendi</h3>
+                    <p>Mengatasi masalah persendian dan tulang</p>
+                </div>
+                <div class="masalah-item">
+                    <div class="masalah-icon">⚡</div>
+                    <h3>Asam Urat Tinggi</h3>
+                    <p>Mengurangi kadar asam urat dalam tubuh</p>
+                </div>
+                <div class="masalah-item">
+                    <div class="masalah-icon">💪</div>
+                    <h3>Nyeri Otot</h3>
+                    <p>Meredakan nyeri dan pegal pada otot</p>
+                </div>
+                <div class="masalah-item">
+                    <div class="masalah-icon">🧠</div>
+                    <h3>Syaraf Kejepit</h3>
+                    <p>Membantu mengatasi masalah syaraf</p>
+                </div>
+                <div class="masalah-item">
+                    <div class="masalah-icon">😫</div>
+                    <h3>Badan Pegal & Linu</h3>
+                    <p>Mengatasi kelelahan dan pegal linu</p>
+                </div>
+                <div class="masalah-item">
+                    <div class="masalah-icon">🦵</div>
+                    <h3>Kerusakan Tulang</h3>
+                    <p>Memperbaiki dan menguatkan tulang</p>
+                </div>
+            </div>
+            <div style="text-align: center; margin-top: 40px;">
+                <h3>Sudah Mencoba Berbagai Produk, Tapi Belum Sembuh Juga?</h3>
+                <p style="font-size: 1.2rem; font-weight: 600; color: var(--gold); margin: 20px 0;">SELAMAT! ANDA TELAH BERADA DI WEBSITE YANG TEPAT</p>
+                <p>Kami hadirkan produk untuk menjaga kesehatan Anda</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="section about" id="about">
+        <div class="container">
+            <h2 class="section-title">Tentang Produk</h2>
+            <div class="about-content">
+                <div class="about-text">
+                    <p>VITALIN Platinum Royal Jelly adalah susu kambing bubuk premium yang dipadukan dengan Royal Jelly murni, menjadikannya kombinasi sempurna antara nutrisi hewani dan superfood alami dari lebah madu.</p>
+                    <p>Produk ini diproses langsung dari peternakan sendiri yang memelihara kambing ras Saanen–Swiss, salah satu jenis kambing penghasil susu terbaik di dunia. Setiap butir susu diproses dengan teknologi modern dan higienis untuk menjaga kualitas nutrisi alami tanpa bahan kimia tambahan.</p>
+                    <p>Yang membuatnya istimewa, VITALIN Platinum dikombinasikan dengan Royal Jelly murni, cairan istimewa dari lebah madu yang dikenal sebagai makanan ratu lebah karena kandungan nutrisinya yang sangat lengkap.</p>
+                </div>
+                <div class="about-image">
+                    <!-- Placeholder untuk gambar produk -->
+                    <div style="width:100%;height:400px;background:linear-gradient(135deg, var(--gold-light), var(--gold));display:flex;align-items:center;justify-content:center;color:white;font-size:1.2rem;">Gambar Produk VITALIN Platinum</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section class="section features" id="features">
+        <div class="container">
+            <h2 class="section-title">Keunggulan Produk</h2>
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-icon">✓</div>
+                    <h3>Bahan Premium</h3>
+                    <p>Terbuat dari susu kambing ras Saanen-Swiss dan Royal Jelly murni berkualitas tinggi</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">✓</div>
+                    <h3>Terjamin Halal</h3>
+                    <p>Memiliki sertifikasi halal resmi dan izin edar BPOM untuk keamanan konsumen</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">✓</div>
+                    <h3>Teknologi Modern</h3>
+                    <p>Diproses dengan teknologi terkini untuk menjaga kualitas nutrisi alami</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section class="section gallery" id="gallery">
+        <div class="container">
+            <h2 class="section-title">Galeri Produk</h2>
+            <div class="gallery-grid">
+                <div class="gallery-item">
+                    <!-- Placeholder untuk gambar produk -->
+                    <div style="width:100%;height:100%;background:linear-gradient(135deg, var(--gold-light), var(--gold));display:flex;align-items:center;justify-content:center;color:white;">Gambar 1</div>
+                </div>
+                <div class="gallery-item">
+                    <div style="width:100%;height:100%;background:linear-gradient(135deg, #e0e0e0, #b0b0b0);display:flex;align-items:center;justify-content:center;color:#777;">Gambar 2</div>
+                </div>
+                <div class="gallery-item">
+                    <div style="width:100%;height:100%;background:linear-gradient(135deg, var(--gold-light), var(--gold));display:flex;align-items:center;justify-content:center;color:white;">Gambar 3</div>
+                </div>
+                <div class="gallery-item">
+                    <div style="width:100%;height:100%;background:linear-gradient(135deg, #e0e0e0, #b0b0b0);display:flex;align-items:center;justify-content:center;color:#777;">Gambar 4</div>
+                </div>
+                <div class="gallery-item">
+                    <div style="width:100%;height:100%;background:linear-gradient(135deg, var(--gold-light), var(--gold));display:flex;align-items:center;justify-content:center;color:white;">Gambar 5</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Benefits Section -->
+    <section class="section benefits" id="benefits">
+        <div class="container">
+            <h2 class="section-title">Manfaat VITALIN Platinum</h2>
+            <div class="benefits-content">
+                <div class="benefit-list">
+                    <div class="benefit-item">
+                        <div class="benefit-icon">🦴</div>
+                        <div>
+                            <h3>Menjaga Kesehatan Tulang dan Sendi</h3>
+                            <p>Memperkuat tulang dan sendi, cocok untuk anak-anak dan lansia</p>
+                        </div>
+                    </div>
+                    <div class="benefit-item">
+                        <div class="benefit-icon">🛡️</div>
+                        <div>
+                            <h3>Meningkatkan Daya Tahan Tubuh</h3>
+                            <p>Meningkatkan sistem kekebalan tubuh secara alami</p>
+                        </div>
+                    </div>
+                    <div class="benefit-item">
+                        <div class="benefit-icon">⚡</div>
+                        <div>
+                            <h3>Meningkatkan Energi dan Vitalitas</h3>
+                            <p>Memberikan stamina dan semangat hidup bagi pria dan wanita aktif</p>
+                        </div>
+                    </div>
+                    <div class="benefit-item">
+                        <div class="benefit-icon">💆</div>
+                        <div>
+                            <h3>Membantu Kecantikan Kulit</h3>
+                            <p>Memperbaiki jaringan kulit, mencerahkan, dan menjaga elastisitas</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="benefit-list">
+                    <div class="benefit-item">
+                        <div class="benefit-icon">🍽️</div>
+                        <div>
+                            <h3>Menyehatkan Pencernaan</h3>
+                            <p>Mudah dicerna dan cocok bagi intoleransi laktosa ringan</p>
+                        </div>
+                    </div>
+                    <div class="benefit-item">
+                        <div class="benefit-icon">🧠</div>
+                        <div>
+                            <h3>Menjaga Fungsi Otak dan Konsentrasi</h3>
+                            <p>Meningkatkan daya ingat, konsentrasi, dan keseimbangan hormon tubuh</p>
+                        </div>
+                    </div>
+                    <div class="benefit-item">
+                        <div class="benefit-icon">💪</div>
+                        <div>
+                            <h3>Membantu Proses Pemulihan Tubuh</h3>
+                            <p>Mempercepat pemulihan pasca sakit, operasi, atau kelelahan berat</p>
+                        </div>
+                    </div>
+                    <div class="benefit-item">
+                        <div class="benefit-icon">❤️</div>
+                        <div>
+                            <h3>Menjaga Kesehatan Jantung</h3>
+                            <p>Meningkatkan metabolisme tubuh dan menjaga kesehatan jantung</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Pricing Section -->
+    <section class="section pricing" id="pricing">
+        <div class="container">
+            <h2 class="section-title">Promo Hari Ini</h2>
+            <p style="text-align: center; margin-bottom: 40px; font-weight: 600;">Stok Terbatas! Segera Pesan Sekarang</p>
+            <div class="pricing-grid">
+                <div class="pricing-card">
+                    <h3>Paket Reguler</h3>
+                    <div class="price">Rp 90.000<span>/box</span></div>
+                    <p>Harga untuk 1 box VITALIN Platinum</p>
+                    <a href="#contact" class="btn" style="margin-top: 20px;">Pesan Sekarang</a>
+                </div>
+                <div class="pricing-card popular">
+                    <div class="pricing-badge">Hemat</div>
+                    <h3>Paket Hemat</h3>
+                    <div class="price">Rp 180.000<span>/2 box</span></div>
+                    <p>Hemat Rp 18.000 untuk pembelian 2 box</p>
+                    <a href="#contact" class="btn" style="margin-top: 20px;">Pesan Sekarang</a>
+                </div>
+                <div class="pricing-card">
+                    <h3>Paket Kronis</h3>
+                    <div class="price">Rp 261.000<span>/3 box</span></div>
+                    <p>Hemat Rp 36.000 untuk pembelian 3 box</p>
+                    <a href="#contact" class="btn" style="margin-top: 20px;">Pesan Sekarang</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Product Info Section -->
+    <section class="section product-info">
+        <div class="container">
+            <h2 class="section-title">Detail Produk</h2>
+            <div class="info-cards">
+                <div class="info-card">
+                    <h3>Komposisi</h3>
+                    <p>Susu Kambing 50%, Krimer Nabati 20%, Gula 20%, Royal Jelly 10%</p>
+                </div>
+                <div class="info-card">
+                    <h3>Berat Bersih</h3>
+                    <p>250 gram (10 sachet)</p>
+                </div>
+                <div class="info-card">
+                    <h3>Izin Edar</h3>
+                    <p>BPOM: MD 071211001300105</p>
+                </div>
+                <div class="info-card">
+                    <h3>Sertifikasi Halal</h3>
+                    <p>ID 34110000753490522</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Guarantee Section -->
+    <section class="section guarantee">
+        <div class="container">
+            <div class="guarantee-content">
+                <div class="guarantee-icon">✓</div>
+                <h2>Garansi Uang Kembali 100%</h2>
+                <p>Kami berani jamin uang kembali 100% jika paket kiriman tidak sampai di tempat Anda</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="section contact" id="contact">
+        <div class="container">
+            <h2 class="section-title">Pesan Sekarang</h2>
+            <p>Segera pesan dan rasakan khasiat VITALIN Platinum Royal Jelly untuk kesehatan Anda</p>
+            <div class="contact-info">
+                <div class="contact-item">
+                    <h3>WhatsApp 1</h3>
+                    <p>0895-1398-0460</p>
+                </div>
+                <div class="contact-item">
+                    <h3>WhatsApp 2</h3>
+                    <p>0822-4200-7345</p>
+                </div>
+                <div class="contact-item">
+                    <h3>WhatsApp 3</h3>
+                    <p>0857-2940-9426</p>
+                </div>
+            </div>
+            <p style="margin-top: 30px;">Melayani pembelian eceran dan grosir, serta pengiriman ke seluruh Indonesia</p>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-column">
+                    <h3>VITALIN Platinum</h3>
+                    <p>Susu Kambing Bubuk dengan Royal Jelly untuk kesehatan optimal keluarga Indonesia.</p>
+                </div>
+                <div class="footer-column">
+                    <h3>Informasi</h3>
+                    <ul class="footer-links">
+                        <li><a href="#about">Tentang Produk</a></li>
+                        <li><a href="#features">Keunggulan</a></li>
+                        <li><a href="#benefits">Manfaat</a></li>
+                        <li><a href="#pricing">Harga</a></li>
+                        <li><a href="#contact">Pesan</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h3>Kontak</h3>
+                    <ul class="footer-links">
+                        <li>WhatsApp: 0895-1398-0460</li>
+                        <li>Email: info@vitalinplatinum.com</li>
+                        <li>Pengiriman ke seluruh Indonesia</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="copyright">
+                <p>&copy; 2023 VITALIN Platinum. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Mobile Navigation Toggle
+        const mobileToggle = document.querySelector('.mobile-toggle');
+        const navMenu = document.querySelector('.nav-menu');
+
+        mobileToggle.addEventListener('click', () => {
+            navMenu.classList.toggle('active');
+        });
+
+        // Close mobile menu when clicking on a link
+        const navLinks = document.querySelectorAll('.nav-menu a');
+        navLinks.forEach(link => {
+            link.addEventListener('click', () => {
+                navMenu.classList.remove('active');
+            });
+        });
+
+        // Header scroll effect
+        window.addEventListener('scroll', () => {
+            const header = document.querySelector('header');
+            if (window.scrollY > 100) {
+                header.style.padding = '10px 0';
+                header.style.boxShadow = '0 5px 15px rgba(0, 0, 0, 0.1)';
+            } else {
+                header.style.padding = '15px 0';
+                header.style.boxShadow = '0 2px 15px rgba(0, 0, 0, 0.1)';
+            }
+        });
+
+        // Smooth scrolling for anchor links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function(e) {
+                e.preventDefault();
+                
+                const targetId = this.getAttribute('href');
+                if (targetId === '#') return;
+                
+                const targetElement = document.querySelector(targetId);
+                if (targetElement) {
+                    window.scrollTo({
+                        top: targetElement.offsetTop - 80,
+                        behavior: 'smooth'
+                    });
+                }
+            });
+        });
+
+        // Animation on scroll
+        const animateOnScroll = () => {
+            const elements = document.querySelectorAll('.masalah-item, .feature-card, .benefit-item, .pricing-card, .info-card');
+            
+            elements.forEach(element => {
+                const elementPosition = element.getBoundingClientRect().top;
+                const screenPosition = window.innerHeight / 1.2;
+                
+                if (elementPosition < screenPosition) {
+                    element.style.opacity = '1';
+                    element.style.transform = 'translateY(0)';
+                }
+            });
+        };
+
+        // Set initial state for animation
+        window.addEventListener('DOMContentLoaded', () => {
+            const elements = document.querySelectorAll('.masalah-item, .feature-card, .benefit-item, .pricing-card, .info-card');
+            
+            elements.forEach(element => {
+                element.style.opacity = '0';
+                element.style.transform = 'translateY(20px)';
+                element.style.transition = 'opacity 0.5s ease, transform 0.5s ease';
+            });
+            
+            window.addEventListener('scroll', animateOnScroll);
+            animateOnScroll(); // Trigger once on load
+        });
+    </script>
+</body>
+</html>
